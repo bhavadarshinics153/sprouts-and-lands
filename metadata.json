@@ -1,0 +1,8 @@
+{
+  "name": "Sprouts and Lands",
+  "description": "Official promotional website for Sprouts and Lands, a cozy pixel-art adventure game by Mosslight Studio. Meet five companions, explore four enchanting worlds, and pre-book free ahead of the February 24, 2027 launch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
